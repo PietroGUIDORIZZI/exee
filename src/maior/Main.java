@@ -1,3 +1,5 @@
+package maior;
+
 import java.util.Scanner;
 
 public class Main {
