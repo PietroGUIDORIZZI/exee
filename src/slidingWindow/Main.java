@@ -2,7 +2,7 @@ package slidingWindow;
 
 public class Main {
         public static void main(String[] args) {
-                int[] nums = {-2, 1, -3, 4, -1, 2, 1, -5};
+                int[] nums = {2, 3, 4, 5};
 
                 int actSum = nums[0];
                 int[] window = new int[2];
